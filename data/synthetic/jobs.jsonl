@@ -1,0 +1,60 @@
+{"created_at":"2026-05-15T23:53:00+00:00","job_id":"J001","preferred_skills":["Python","Power BI"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-01-26T09:39:00+00:00","job_id":"J002","preferred_skills":["FastAPI","Redis"],"required_skills":["Python","SQL","Docker"],"title":"Backend Developer"}
+{"created_at":"2026-04-18T11:54:00+00:00","job_id":"J003","preferred_skills":["CSS","TypeScript"],"required_skills":["JavaScript","React","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-01-18T01:21:00+00:00","job_id":"J004","preferred_skills":["Spark","Docker"],"required_skills":["SQL","Python","Airflow"],"title":"Data Engineer"}
+{"created_at":"2026-04-13T04:07:00+00:00","job_id":"J005","preferred_skills":["Docker","PyTorch"],"required_skills":["Python","scikit-learn","SQL"],"title":"ML Engineer"}
+{"created_at":"2026-03-23T18:37:00+00:00","job_id":"J006","preferred_skills":["React","Redis"],"required_skills":["Node.js","JavaScript","SQL"],"title":"Full Stack Developer"}
+{"created_at":"2026-05-19T03:16:00+00:00","job_id":"J007","preferred_skills":["Power BI","Python"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-02-20T14:02:00+00:00","job_id":"J008","preferred_skills":["Docker","Redis"],"required_skills":["Python","SQL","FastAPI"],"title":"Backend Developer"}
+{"created_at":"2026-01-19T14:33:00+00:00","job_id":"J009","preferred_skills":["Node.js","TypeScript"],"required_skills":["JavaScript","React","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-03-07T08:24:00+00:00","job_id":"J010","preferred_skills":["Airflow","Docker"],"required_skills":["SQL","Python","Spark"],"title":"Data Engineer"}
+{"created_at":"2026-05-13T20:14:00+00:00","job_id":"J011","preferred_skills":["Docker","SQL"],"required_skills":["Python","scikit-learn","PyTorch"],"title":"ML Engineer"}
+{"created_at":"2026-01-15T08:16:00+00:00","job_id":"J012","preferred_skills":["SQL","Redis"],"required_skills":["Node.js","JavaScript","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-04-16T02:29:00+00:00","job_id":"J013","preferred_skills":["Power BI","Python"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-05-01T09:06:00+00:00","job_id":"J014","preferred_skills":["Redis","Docker"],"required_skills":["Python","SQL","FastAPI"],"title":"Backend Developer"}
+{"created_at":"2026-02-12T09:04:00+00:00","job_id":"J015","preferred_skills":["TypeScript","Node.js"],"required_skills":["JavaScript","React","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-03-24T12:58:00+00:00","job_id":"J016","preferred_skills":["Airflow","Docker"],"required_skills":["SQL","Python","Spark"],"title":"Data Engineer"}
+{"created_at":"2026-03-09T09:20:00+00:00","job_id":"J017","preferred_skills":["PyTorch","SQL"],"required_skills":["Python","scikit-learn","Docker"],"title":"ML Engineer"}
+{"created_at":"2026-05-08T18:17:00+00:00","job_id":"J018","preferred_skills":["SQL","Redis"],"required_skills":["Node.js","JavaScript","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-04-08T05:41:00+00:00","job_id":"J019","preferred_skills":["Python","Power BI"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-03-26T03:38:00+00:00","job_id":"J020","preferred_skills":["FastAPI","Docker"],"required_skills":["Python","SQL","Redis"],"title":"Backend Developer"}
+{"created_at":"2026-05-05T15:07:00+00:00","job_id":"J021","preferred_skills":["Node.js","CSS"],"required_skills":["JavaScript","React","TypeScript"],"title":"Frontend Developer"}
+{"created_at":"2026-05-30T14:30:00+00:00","job_id":"J022","preferred_skills":["Spark","Docker"],"required_skills":["SQL","Python","Airflow"],"title":"Data Engineer"}
+{"created_at":"2026-02-18T17:46:00+00:00","job_id":"J023","preferred_skills":["PyTorch","Docker"],"required_skills":["Python","scikit-learn","SQL"],"title":"ML Engineer"}
+{"created_at":"2026-02-08T16:58:00+00:00","job_id":"J024","preferred_skills":["Redis","React"],"required_skills":["Node.js","JavaScript","SQL"],"title":"Full Stack Developer"}
+{"created_at":"2026-04-28T00:39:00+00:00","job_id":"J025","preferred_skills":["Power BI","Python"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-01-26T10:03:00+00:00","job_id":"J026","preferred_skills":["FastAPI","Redis"],"required_skills":["Python","SQL","Docker"],"title":"Backend Developer"}
+{"created_at":"2026-04-17T05:29:00+00:00","job_id":"J027","preferred_skills":["TypeScript","Node.js"],"required_skills":["JavaScript","React","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-01-26T04:22:00+00:00","job_id":"J028","preferred_skills":["Docker","Spark"],"required_skills":["SQL","Python","Airflow"],"title":"Data Engineer"}
+{"created_at":"2026-05-18T14:03:00+00:00","job_id":"J029","preferred_skills":["PyTorch","SQL"],"required_skills":["Python","scikit-learn","Docker"],"title":"ML Engineer"}
+{"created_at":"2026-04-25T05:21:00+00:00","job_id":"J030","preferred_skills":["Redis","React"],"required_skills":["Node.js","JavaScript","SQL"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-12T01:04:00+00:00","job_id":"J031","preferred_skills":["Power BI","Tableau"],"required_skills":["SQL","Excel","Python"],"title":"Data Analyst"}
+{"created_at":"2026-04-11T17:04:00+00:00","job_id":"J032","preferred_skills":["Redis","FastAPI"],"required_skills":["Python","SQL","Docker"],"title":"Backend Developer"}
+{"created_at":"2026-05-20T22:03:00+00:00","job_id":"J033","preferred_skills":["Node.js","TypeScript"],"required_skills":["JavaScript","React","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-02-23T10:19:00+00:00","job_id":"J034","preferred_skills":["Airflow","Spark"],"required_skills":["SQL","Python","Docker"],"title":"Data Engineer"}
+{"created_at":"2026-01-01T14:10:00+00:00","job_id":"J035","preferred_skills":["SQL","Docker"],"required_skills":["Python","scikit-learn","PyTorch"],"title":"ML Engineer"}
+{"created_at":"2026-04-03T10:05:00+00:00","job_id":"J036","preferred_skills":["React","SQL"],"required_skills":["Node.js","JavaScript","Redis"],"title":"Full Stack Developer"}
+{"created_at":"2026-01-28T19:45:00+00:00","job_id":"J037","preferred_skills":["Power BI","Tableau"],"required_skills":["SQL","Excel","Python"],"title":"Data Analyst"}
+{"created_at":"2026-04-20T00:49:00+00:00","job_id":"J038","preferred_skills":["FastAPI","Redis"],"required_skills":["Python","SQL","Docker"],"title":"Backend Developer"}
+{"created_at":"2026-01-21T08:45:00+00:00","job_id":"J039","preferred_skills":["Node.js","CSS"],"required_skills":["JavaScript","React","TypeScript"],"title":"Frontend Developer"}
+{"created_at":"2026-01-11T13:04:00+00:00","job_id":"J040","preferred_skills":["Docker","Spark"],"required_skills":["SQL","Python","Airflow"],"title":"Data Engineer"}
+{"created_at":"2026-05-14T05:45:00+00:00","job_id":"J041","preferred_skills":["Docker","PyTorch"],"required_skills":["Python","scikit-learn","SQL"],"title":"ML Engineer"}
+{"created_at":"2026-01-24T08:57:00+00:00","job_id":"J042","preferred_skills":["SQL","Redis"],"required_skills":["Node.js","JavaScript","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-02-18T06:03:00+00:00","job_id":"J043","preferred_skills":["Power BI","Python"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-04-09T04:13:00+00:00","job_id":"J044","preferred_skills":["Docker","FastAPI"],"required_skills":["Python","SQL","Redis"],"title":"Backend Developer"}
+{"created_at":"2026-03-14T15:13:00+00:00","job_id":"J045","preferred_skills":["CSS","TypeScript"],"required_skills":["JavaScript","React","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-04-05T05:19:00+00:00","job_id":"J046","preferred_skills":["Airflow","Spark"],"required_skills":["SQL","Python","Docker"],"title":"Data Engineer"}
+{"created_at":"2026-02-10T21:43:00+00:00","job_id":"J047","preferred_skills":["SQL","Docker"],"required_skills":["Python","scikit-learn","PyTorch"],"title":"ML Engineer"}
+{"created_at":"2026-04-18T02:21:00+00:00","job_id":"J048","preferred_skills":["React","Redis"],"required_skills":["Node.js","JavaScript","SQL"],"title":"Full Stack Developer"}
+{"created_at":"2026-01-02T07:25:00+00:00","job_id":"J049","preferred_skills":["Python","Power BI"],"required_skills":["SQL","Excel","Tableau"],"title":"Data Analyst"}
+{"created_at":"2026-01-13T06:28:00+00:00","job_id":"J050","preferred_skills":["Redis","Docker"],"required_skills":["Python","SQL","FastAPI"],"title":"Backend Developer"}
+{"created_at":"2026-04-04T14:22:00+00:00","job_id":"J051","preferred_skills":["TypeScript","Node.js"],"required_skills":["JavaScript","React","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-02-09T00:00:00+00:00","job_id":"J052","preferred_skills":["Airflow","Docker"],"required_skills":["SQL","Python","Spark"],"title":"Data Engineer"}
+{"created_at":"2026-02-14T05:40:00+00:00","job_id":"J053","preferred_skills":["SQL","PyTorch"],"required_skills":["Python","scikit-learn","Docker"],"title":"ML Engineer"}
+{"created_at":"2026-01-18T04:06:00+00:00","job_id":"J054","preferred_skills":["Redis","SQL"],"required_skills":["Node.js","JavaScript","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-19T02:38:00+00:00","job_id":"J055","preferred_skills":["Power BI","Tableau"],"required_skills":["SQL","Excel","Python"],"title":"Data Analyst"}
+{"created_at":"2026-05-03T13:58:00+00:00","job_id":"J056","preferred_skills":["Redis","FastAPI"],"required_skills":["Python","SQL","Docker"],"title":"Backend Developer"}
+{"created_at":"2026-03-15T07:04:00+00:00","job_id":"J057","preferred_skills":["CSS","TypeScript"],"required_skills":["JavaScript","React","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-02-15T06:23:00+00:00","job_id":"J058","preferred_skills":["Airflow","Spark"],"required_skills":["SQL","Python","Docker"],"title":"Data Engineer"}
+{"created_at":"2026-01-26T12:27:00+00:00","job_id":"J059","preferred_skills":["Docker","PyTorch"],"required_skills":["Python","scikit-learn","SQL"],"title":"ML Engineer"}
+{"created_at":"2026-03-26T05:15:00+00:00","job_id":"J060","preferred_skills":["SQL","Redis"],"required_skills":["Node.js","JavaScript","React"],"title":"Full Stack Developer"}
